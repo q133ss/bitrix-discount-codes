@@ -1,0 +1,25 @@
+{
+    "name": "q133ss/bitrix-discount-codes",
+    "description": "Bitrix module and component for issuing and checking unique discount codes",
+    "type": "project",
+    "license": "proprietary",
+    "require": {
+        "php": ">=7.4"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.6 || ^10.5 || ^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Oficemag\\Discount\\": "local/modules/oficemag.discount/lib/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Oficemag\\Discount\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    }
+}
